@@ -359,6 +359,10 @@ footer a{display:inline-block;padding:13px 0}
   .tb dl div:nth-child(odd){border-right:1px solid var(--line)}
   .tb dl div:last-child{display:none}
 }
+/* justified body text */
+p,li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+.meta,.plinks,figcaption,.ev,td p,th p{text-align:left;hyphens:manual}
+@media (max-width:620px){p,li{text-align:left;hyphens:manual}}
 </style>
 </head>
 <body>
