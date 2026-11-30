@@ -115,15 +115,27 @@ header p{text-align:center;hyphens:manual}
   <h2>Projects</h2>
   <div class="entry">
     <div class="row"><span><span class="t">Machine-learning prediction of a proton-irradiated lead-free solar cell</span></span><span class="r">Course project</span></div>
-    <p>With two teammates, supervised by Dr. S. M. Sadakatul Bari. I ran all the simulations, starting with the radiation chain for an ITO/C60/Rb₂AgInBr₆/Cu₂NiSnS₄/Pt cell in the ISS orbit: SPENVIS (AP9 protons), MULASSIS (5 mm glass) and SRIM/TRIM gave a radiation defect density of 1.59 × 10⁷ cm⁻³, added in SCAPS-1D. Produced 4,212 simulated devices (efficiency 1.5–37%); the training of 5 regression models was done with AI-assisted coding: CatBoost reached a test R² of 0.9999 and a 0.48% efficiency error on 48 unseen devices; SHAP showed defect and acceptor density dominate. The model fails outside its range, and the data are simulated only.</p>
+    <ul>
+      <li>CatBoost reached a test R² of 0.9999 and a 0.48% efficiency error on 48 unseen devices; SHAP showed defect and acceptor density dominate.</li>
+      <li>With two teammates, supervised by Dr. S. M. Sadakatul Bari. I ran all the simulations for an ITO/C60/Rb₂AgInBr₆/Cu₂NiSnS₄/Pt cell in the ISS orbit: SPENVIS (AP9 protons), MULASSIS (5 mm glass) and SRIM/TRIM gave a defect density of 1.59 × 10⁷ cm⁻³, added in SCAPS-1D, producing 4,212 devices (efficiency 1.5–37%). Training the 5 regression models used AI-assisted coding.</li>
+      <li>Limits: the model fails outside its range; the data are simulated. Learned: how to carry a particle environment through to device damage. I will reuse this chain in my thesis and use surrogate models to screen materials.</li>
+    </ul>
   </div>
   <div class="entry">
     <div class="row"><span><span class="t">AeroSoar</span>: vertical air velocity estimation for soaring gliders</span><span class="r">DSP sessional project</span></div>
-    <p>In simulation, substituting the true speed rate for the Kalman filter’s estimate cut its error in speed changes from 0.70 to 0.05 m/s. First author, with two co-authors, of an open-source simulator (Python and JavaScript, MIT licence, developed with AI-assisted coding) that estimates vertical air velocity and detects thermals for autonomous soaring gliders. Compared causal filters and detectors (Kalman, extended Kalman, particle filters, CUSUM) over 30 simulated flights per condition, 3 mission types and sensor faults, and replayed 53 minutes of recorded flight data (public ALFA dataset) to check the sensor assumptions. Reproducible from fixed seeds; simulation only, with no claim of flight readiness. <a href="https://github.com/aishadin330-glitch/Aerosoar" target="_blank" rel="noopener">Code</a> · <a href="https://aishadin330-glitch.github.io/Aerosoar/" target="_blank" rel="noopener">Live simulator</a> · <a href="https://doi.org/10.5281/zenodo.24621517" target="_blank" rel="noopener">DOI 10.5281/zenodo.24621517</a></p>
+    <ul>
+      <li>In simulation, substituting the true speed rate for the Kalman filter’s estimate cut its error in speed changes from 0.70 to 0.05 m/s.</li>
+      <li>First author, with two co-authors, of an open-source simulator (Python and JavaScript, MIT licence, developed with AI-assisted coding). Compared Kalman, extended Kalman, particle filters and CUSUM over 30 flights per condition, 3 mission types and sensor faults; replayed 53 minutes of recorded flight data (public ALFA dataset) to check the sensor assumptions.</li>
+      <li>Simulation only; reproducible from fixed seeds. <a href="https://github.com/aishadin330-glitch/Aerosoar" target="_blank" rel="noopener">Code</a> · <a href="https://aishadin330-glitch.github.io/Aerosoar/" target="_blank" rel="noopener">Live simulator</a> · <a href="https://doi.org/10.5281/zenodo.24621517" target="_blank" rel="noopener">DOI 10.5281/zenodo.24621517</a></li>
+      <li>Learned: fair method comparison, which I will apply to my thesis simulations.</li>
+    </ul>
   </div>
   <div class="entry">
     <div class="row"><span><span class="t">Solar panel selection for the PicoSat</span>, PicoSat4Bangladesh</span><span class="r">Trade study</span></div>
-    <p>Recommended the Aphelion 1U panel at $1,499, against $2,500–3,600 for the alternatives, after comparing 3 commercial 1U CubeSat solar panels (Spectrolab XTE-SF, Aphelion 1U, EnduroSat 1U Solar-Z) on 5 criteria: efficiency, power, temperature range, sensors and price.</p>
+    <ul>
+      <li>Recommended the Aphelion 1U panel at $1,499, against $2,500–3,600 for the alternatives, after comparing 3 commercial 1U CubeSat panels (Spectrolab XTE-SF, Aphelion, EnduroSat) on 5 criteria: efficiency, power, temperature range, sensors and price.</li>
+      <li>Learned: a cell is judged by what a mission demands, not by efficiency alone. This shapes what I test in space solar cells.</li>
+    </ul>
   </div>
 </section>
 
@@ -149,7 +161,7 @@ header p{text-align:center;hyphens:manual}
     <div><dt>Simulation and analysis</dt><dd>SCAPS-1D, Materials Studio, SRIM/TRIM, SPENVIS, SR-NIEL, OriginPro, ImageJ, numerical methods</dd></div>
     <div><dt>Machine learning</dt><dd>Regression models (random forest, CatBoost, XGBoost) and SHAP analysis, built with AI-assisted coding</dd></div>
     <div><dt>Signal processing and code</dt><dd>Causal filters, CUSUM change detection, Welch spectral analysis; C for microcontrollers (register-level, Keil); Python and JavaScript through AI-assisted coding</dd></div>
-    <div><dt>Embedded and avionics</dt><dd>ARM architecture and assembly, register-level C programming (GPIO, AHB bus access), control systems; taken as the Real-Time Embedded Systems course (sixth semester) and used in its sessional and the Avionics Systems Design sessional (Tiva C TM4C123G, Keil)</dd></div>
+    <div><dt>Embedded and avionics</dt><dd>ARM assembly, register-level C (GPIO, AHB), control systems; from the Real-Time Embedded Systems course (sixth semester), its sessional and the Avionics Systems Design sessional (Tiva C TM4C123G, Keil)</dd></div>
     <div><dt>Communications and RF</dt><dd>AM, SSB, FM and PCM; ASK and FSK; transmission lines and VSWR; used in the Communication Systems sessional</dd></div>
   </dl>
 </section>
